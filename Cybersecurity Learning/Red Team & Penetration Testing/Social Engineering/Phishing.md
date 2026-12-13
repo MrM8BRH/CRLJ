@@ -123,7 +123,7 @@ Web Scraping Tools and Resources
 ### Social Media
 - [OSINT Hopain](https://osint.hopain.cyou/)
 - [What's My Name](https://whatsmyname.app/)
-- [User Search](https://usersearch.org/)
+- [UserSearch](https://usersearch.com/) - Username, email and phone research with integrated premium OSINT data; some username checks need no account, while full access requires an account and premium data is paid.
 - [Custom Google Search Engine](https://cse.google.com/cse?cx=72ea9d8cfefc142d3)
 - [NameChk Plugin Search Results](https://namechk.com/namechk-plugin-search-results)
 - [NameCheckr](https://www.namecheckr.com/)
